@@ -12,7 +12,6 @@
       "@type": "PostalAddress",
       "addressLocality": "Cáceres",
       "addressRegion": "Extremadura",
-      "postalCode": "10004",
       "addressCountry": "ES"
     },
     "areaServed": [
@@ -28,8 +27,7 @@
     ],
     "priceRange": "€€",
     "knowsAbout": ["Caniche Toy", "Schnauzer Miniatura", "Crianza responsable de perros", "Núcleo Zoológico"],
-    "sameAs": ["https://www.instagram.com/deterrajaras/", "https://www.tiktok.com/@deterrajaras"],
-    "founder": { "@id": "https://deterrajaras.es/#juanra" }
+    "sameAs": ["https://www.instagram.com/deterrajaras/", "https://www.tiktok.com/@deterrajaras"]
   },
   "logo": "favicon.png",
   "fotosNegocio": [
