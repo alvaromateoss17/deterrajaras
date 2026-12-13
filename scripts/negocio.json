@@ -1,0 +1,75 @@
+{
+  "base": "https://deterrajaras.es",
+  "negocio": {
+    "@type": "LocalBusiness",
+    "@id": "https://deterrajaras.es/#negocio",
+    "name": "Deterrajaras",
+    "description": "Criadero familiar de Caniche Toy y Schnauzer Miniatura en Cáceres, Extremadura. Núcleo Zoológico registrado. Más de 20 años de experiencia. Cachorros con chip, vacunas y documentación completa.",
+    "url": "https://deterrajaras.es/",
+    "telephone": "+34670225384",
+    "email": "criaderodeterrajaras@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cáceres",
+      "addressRegion": "Extremadura",
+      "postalCode": "10004",
+      "addressCountry": "ES"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Cáceres" },
+      { "@type": "City", "name": "Badajoz" },
+      { "@type": "City", "name": "Mérida" },
+      { "@type": "City", "name": "Plasencia" },
+      { "@type": "City", "name": "Madrid" },
+      { "@type": "City", "name": "Salamanca" },
+      { "@type": "City", "name": "Sevilla" },
+      { "@type": "AdministrativeArea", "name": "Extremadura" },
+      { "@type": "Country", "name": "España" }
+    ],
+    "priceRange": "€€",
+    "knowsAbout": ["Caniche Toy", "Schnauzer Miniatura", "Crianza responsable de perros", "Núcleo Zoológico"],
+    "sameAs": ["https://www.instagram.com/deterrajaras/", "https://www.tiktok.com/@deterrajaras"],
+    "founder": { "@id": "https://deterrajaras.es/#juanra" }
+  },
+  "logo": "favicon.png",
+  "fotosNegocio": [
+    "imagenes_caniches/cachorros_caniches_001.jpeg",
+    "imagenes_caniches/schnauzer-mini-negro-y-sal-pimienta-1200.webp"
+  ],
+  "persona": {
+    "@type": "Person",
+    "@id": "https://deterrajaras.es/#juanra",
+    "name": "Juanra",
+    "jobTitle": "Criador",
+    "url": "https://deterrajaras.es/#historia",
+    "worksFor": { "@id": "https://deterrajaras.es/#negocio" },
+    "description": "Criador de Caniche Toy y Schnauzer Miniatura con más de 20 años de experiencia y trayectoria en competición nacional de Schnauzer Miniatura.",
+    "knowsAbout": ["Caniche Toy", "Schnauzer Miniatura", "Cría responsable de perros", "Stripping del Schnauzer Miniatura", "Pruebas de salud en reproductores"]
+  },
+  "paginas": {
+    "/": { "sobreNegocio": true },
+    "/caniche-toy": { "sobreNegocio": true, "migas": [["Caniche Toy", "/caniche-toy"]] },
+    "/schnauzer-mini": {
+      "sobreNegocio": true,
+      "migas": [["Schnauzer Mini", "/schnauzer-mini"]],
+      "imagenes": [
+        { "ruta": "imagenes_caniches/schnauzer-mini-blanco-adulto-patio-1200.webp", "caption": "Schnauzer Miniatura blanco adulto del criadero Deterrajaras en Cáceres" }
+      ]
+    },
+    "/caniche-toy-extremadura": {
+      "sobreNegocio": true,
+      "migas": [["Caniche Toy", "/caniche-toy"], ["Caniche Toy en Extremadura", "/caniche-toy-extremadura"]]
+    },
+    "/schnauzer-mini-extremadura": {
+      "sobreNegocio": true,
+      "migas": [["Schnauzer Mini", "/schnauzer-mini"], ["Schnauzer Mini en Extremadura", "/schnauzer-mini-extremadura"]]
+    },
+    "/criadero-caceres": { "sobreNegocio": true, "migas": [["Criadero en Cáceres", "/criadero-caceres"]] },
+    "/cachorros-madrid": { "sobreNegocio": true, "migas": [["Entrega en toda España", "/cachorros-madrid"]] },
+    "/camadas": { "sobreNegocio": true, "tipo": "CollectionPage", "migas": [["Camadas", "/camadas"]] },
+    "/blog": { "tipo": "CollectionPage", "migas": [["Blog", "/blog"]] },
+    "/test-raza": { "migas": [["Test de raza", "/test-raza"]] },
+    "/aviso-legal": { "sinMarcado": true },
+    "/politica-privacidad": { "sinMarcado": true }
+  }
+}

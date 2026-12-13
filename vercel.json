@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node scripts/sync-panel.mjs",
+  "buildCommand": "node scripts/sync-panel.mjs && node scripts/datos-estructurados.mjs",
   "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
