@@ -28,6 +28,7 @@
 import { readFileSync, writeFileSync, readdirSync, unlinkSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { medirImagen } from './medir-imagen.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://deterrajaras.es';
@@ -240,37 +241,8 @@ function sitemap(camadas) {
   </url>`).join('\n');
 }
 
-/** Mide una imagen local (PNG/WebP/JPEG) para poder poner width/height.
- *  Si no se puede medir, devuelve null: no se inventan dimensiones. */
-function medir(foto) {
-  if (/^https?:/.test(foto)) return null;
-  try {
-    const b = readFileSync(join(RAIZ, foto.replace(/^\//, '')));
-    if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
-    if (b.length > 30 && b.toString('latin1', 0, 4) === 'RIFF' && b.toString('latin1', 8, 12) === 'WEBP') {
-      const tipo = b.toString('latin1', 12, 16);
-      if (tipo === 'VP8 ') return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
-      if (tipo === 'VP8L') {
-        const n = b.readUInt32LE(21);
-        return { w: (n & 0x3fff) + 1, h: ((n >> 14) & 0x3fff) + 1 };
-      }
-      if (tipo === 'VP8X') return { w: b.readUIntLE(24, 3) + 1, h: b.readUIntLE(27, 3) + 1 };
-    }
-    if (b[0] === 0xff && b[1] === 0xd8) {
-      for (let i = 2; i < b.length - 9; ) {
-        if (b[i] !== 0xff) { i++; continue; }
-        const marca = b[i + 1];
-        if (marca >= 0xc0 && marca <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marca)) {
-          return { h: b.readUInt16BE(i + 5), w: b.readUInt16BE(i + 7) };
-        }
-        i += 2 + b.readUInt16BE(i + 2);
-      }
-    }
-  } catch {
-    // Foto no legible (p. ej. no se descargó del panel): se publica sin medidas.
-  }
-  return null;
-}
+/** Medidas de una foto local, para poner width/height. Las remotas no se miden. */
+const medir = (foto) => (/^https?:/.test(foto) ? null : medirImagen(join(RAIZ, foto.replace(/^\//, ''))));
 
 /** Alt de la foto n. Si el array no trae alts (respaldo antiguo), se calcula
  *  con la misma fórmula que aWeb(): mismo texto, no uno nuevo. */
