@@ -1,0 +1,8 @@
+# Informes y documentos internos del repositorio: no se publican en la web.
+/*.md
+/*.numbers
+/.claude/
+/.impeccable/
+/.taste-skill/
+# Herramientas locales que el build de Vercel no ejecuta.
+scripts/*.py
