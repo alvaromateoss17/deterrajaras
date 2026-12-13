@@ -175,10 +175,8 @@ function generar(html) {
   const articulo = anteriores.find((n) => esTipo(n, 'Article', 'BlogPosting'));
   const coleccion = conf.tipo === 'CollectionPage' || ruta.startsWith('/blog/categoria/');
 
-  let migas = null;
-  if (conf.migas) migas = conf.migas.map(([nombre, r]) => [nombre, `${BASE}${r}`]);
-  else if (ruta.startsWith('/camadas/')) migas = [['Camadas', `${BASE}/camadas`], [h1, url]];
-  else if (ruta !== '/') migas = migasVisibles(dom, url);
+  // Solo se declaran migas donde la página las muestra.
+  const migas = ruta === '/' ? null : migasVisibles(dom, url);
 
   const pagina = {
     '@type': coleccion ? 'CollectionPage' : 'WebPage',
@@ -210,9 +208,10 @@ function generar(html) {
   const grafo = [
     { '@type': 'WebSite', '@id': WEBSITE, url: `${BASE}/`, name: 'Deterrajaras', inLanguage: 'es-ES', publisher: ref(NEGOCIO) },
     negocio(),
-    CONF.persona,
     pagina,
   ];
+  // La ficha de Juanra solo va en las páginas que le nombran.
+  if (/\bJuanra\b/.test(texto(dom))) grafo.splice(2, 0, CONF.persona);
 
   if (migas) {
     grafo.push({

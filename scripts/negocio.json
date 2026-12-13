@@ -46,27 +46,24 @@
   },
   "paginas": {
     "/": { "sobreNegocio": true },
-    "/caniche-toy": { "sobreNegocio": true, "migas": [["Caniche Toy", "/caniche-toy"]] },
+    "/caniche-toy": { "sobreNegocio": true },
     "/schnauzer-mini": {
       "sobreNegocio": true,
-      "migas": [["Schnauzer Mini", "/schnauzer-mini"]],
       "imagenes": [
         { "ruta": "imagenes_caniches/schnauzer-mini-blanco-adulto-patio-1200.webp", "caption": "Schnauzer Miniatura blanco adulto del criadero Deterrajaras en Cáceres" }
       ]
     },
     "/caniche-toy-extremadura": {
-      "sobreNegocio": true,
-      "migas": [["Caniche Toy", "/caniche-toy"], ["Caniche Toy en Extremadura", "/caniche-toy-extremadura"]]
+      "sobreNegocio": true
     },
     "/schnauzer-mini-extremadura": {
-      "sobreNegocio": true,
-      "migas": [["Schnauzer Mini", "/schnauzer-mini"], ["Schnauzer Mini en Extremadura", "/schnauzer-mini-extremadura"]]
+      "sobreNegocio": true
     },
-    "/criadero-caceres": { "sobreNegocio": true, "migas": [["Criadero en Cáceres", "/criadero-caceres"]] },
-    "/cachorros-madrid": { "sobreNegocio": true, "migas": [["Entrega en toda España", "/cachorros-madrid"]] },
-    "/camadas": { "sobreNegocio": true, "tipo": "CollectionPage", "migas": [["Camadas", "/camadas"]] },
-    "/blog": { "tipo": "CollectionPage", "migas": [["Blog", "/blog"]] },
-    "/test-raza": { "migas": [["Test de raza", "/test-raza"]] },
+    "/criadero-caceres": { "sobreNegocio": true },
+    "/cachorros-madrid": { "sobreNegocio": true },
+    "/camadas": { "sobreNegocio": true, "tipo": "CollectionPage" },
+    "/blog": { "tipo": "CollectionPage" },
+    "/test-raza": { },
     "/aviso-legal": { "sinMarcado": true },
     "/politica-privacidad": { "sinMarcado": true }
   }
