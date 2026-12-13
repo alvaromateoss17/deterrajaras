@@ -141,6 +141,12 @@ function imagen(ruta, extra = {}) {
 }
 
 const ref = (id) => ({ '@id': id });
+/** Google pide hora y zona. A una fecha sin hora se le pone la convención de la
+ *  web (mediodía en Madrid); el día no cambia. */
+const DESFASE = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Madrid', timeZoneName: 'longOffset' });
+const fecha = (f) => (/^\d{4}-\d\d-\d\d$/.test(f ?? '')
+  ? `${f}T12:00:00${DESFASE.formatToParts(new Date(`${f}T12:00:00Z`)).find((p) => p.type === 'timeZoneName').value.slice(3)}`
+  : f);
 const sinVacios = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length)));
 const esTipo = (n, ...tipos) => [n['@type']].flat().some((t) => tipos.includes(t));
 
@@ -227,8 +233,8 @@ function generar(html) {
       headline: h1,
       description: descripcion,
       image: foto ? imagen(foto, previa?.caption ? { caption: previa.caption } : {}) : undefined,
-      datePublished: articulo.datePublished,
-      dateModified: articulo.dateModified,
+      datePublished: fecha(articulo.datePublished),
+      dateModified: fecha(articulo.dateModified),
       author: ref(/\bJuanra\b/.test(firma) ? PERSONA : NEGOCIO),
       publisher: ref(NEGOCIO),
       mainEntityOfPage: ref(idPagina),
