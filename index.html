@@ -33,86 +33,17 @@
     <style>@font-face {font-family: 'Lato';font-style: normal;font-weight: 400;font-display: swap;src: url('/fonts/lato-400-latin-ext.woff2') format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Lato';font-style: normal;font-weight: 400;font-display: swap;src: url('/fonts/lato-400-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Lato';font-style: normal;font-weight: 700;font-display: swap;src: url('/fonts/lato-700-latin-ext.woff2') format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Lato';font-style: normal;font-weight: 700;font-display: swap;src: url('/fonts/lato-700-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Lato';font-style: normal;font-weight: 900;font-display: swap;src: url('/fonts/lato-900-latin-ext.woff2') format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Lato';font-style: normal;font-weight: 900;font-display: swap;src: url('/fonts/lato-900-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Playfair Display';font-style: normal;font-weight: 400 900;font-display: swap;src: url('/fonts/playfair-display-700-latin-ext.woff2') format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Playfair Display';font-style: normal;font-weight: 400 900;font-display: swap;src: url('/fonts/playfair-display-700-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Playfair Display';font-style: italic;font-weight: 400;font-display: swap;src: url('/fonts/playfair-display-400-italic-latin-ext.woff2') format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Playfair Display';font-style: italic;font-weight: 400;font-display: swap;src: url('/fonts/playfair-display-400-italic-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Playfair Display';font-style: italic;font-weight: 600;font-display: swap;src: url('/fonts/playfair-display-600-italic-latin.woff2') format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}</style>
     <!-- Imagen de la portada: precargada para el LCP -->
     <link rel="preload" as="image" href="/imagenes_caniches/raza_caniche_hero_1200.webp" imagesrcset="/imagenes_caniches/home_hero_caniche_600.webp 600w, /imagenes_caniches/home_hero_caniche_800.webp 800w, /imagenes_caniches/raza_caniche_hero_1200.webp 1200w" imagesizes="(max-width: 639px) 160vw, (max-aspect-ratio: 10/11) 160vw, 680px" fetchpriority="high">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Cuánto cuesta un Caniche Toy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En España, un Caniche Toy (o Poodle Toy) de criador responsable cuesta entre 900 € y 2.500 € en 2026. El precio depende del color, el pedigrí, las pruebas de salud de los padres y lo que incluya la entrega. Un cachorro por 300 € no sale de un criadero legal: ese precio no cubre ni los costes veterinarios. El precio de cada camada te lo damos por WhatsApp. Aquí tienes el desglose completo del precio del Caniche Toy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuánto cuesta un Schnauzer Miniatura?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Un Schnauzer Miniatura de criador responsable cuesta entre 900 € y 2.000 € en España en 2026. El negro y el sal y pimienta suelen ser los más asequibles; el blanco, el más caro. Por debajo de 500 €, desconfía: casi siempre falta algo, y suele ser la salud. Te contamos qué influye en el precio del Schnauzer Mini, y el de nuestras camadas te lo damos por WhatsApp."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo saber si un criadero de perros es legal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pide su número de Núcleo Zoológico y compruébalo con la consejería de su comunidad autónoma. Además, un criadero legal entrega el cachorro con microchip, cartilla sanitaria y contrato de compraventa, y no tiene problema en enseñarte dónde viven los cachorros. Nosotros somos Núcleo Zoológico registrado en Extremadura. Te explicamos cómo comprobar si un criador es legal, paso a paso."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué papeles debe llevar un cachorro al comprarlo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Como mínimo: microchip, cartilla sanitaria sellada por un veterinario colegiado con vacunas y desparasitaciones al día, y contrato de compraventa conforme a la Ley 7/2023. La ley obliga a que el cachorro esté identificado con microchip antes de venderse, y después se hace el cambio de titularidad a tu nombre. Si se vende como raza pura, pide también el pedigrí (LOE). Nuestros cachorros salen con microchip, cartilla y contrato, sin excepción. Más en cómo comprar un cachorro con garantías."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿A qué edad se puede separar a un cachorro de su madre?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nunca antes de las 8 semanas: la Ley 7/2023 de Bienestar Animal prohíbe vender o ceder perros más jóvenes. Esas semanas con la madre y los hermanos son clave para su salud y su carácter. Nosotros los entregamos cuando tienen las dos vacunas puestas, con 2 o 3 meses. Si alguien te ofrece un cachorro de 5 o 6 semanas, es una señal de alarma."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo funciona la reserva de un cachorro?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cuando eliges tu cachorro, se reserva a tu nombre con una señal que se descuenta del precio final: no es un coste extra. El importe depende de la camada y te lo explicamos antes de que pagues nada. Ahora mismo no hay cachorros disponibles y la lista de espera está completa, así que no estamos apuntando a más familias: anunciaremos en la web cuándo tendremos nuevas camadas. Consulta las camadas disponibles y la lista de espera."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo ver al cachorro y a la madre antes de llevármelo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, en fotos, vídeos y videollamada siempre que quieras: te enseñamos a tu cachorro, a la madre y dónde crecen. No hacemos visitas al criadero, porque hasta que los cachorros terminan sus vacunas no conviene que pase gente de fuera y las madres necesitan tranquilidad. Conoces a tu cachorro en persona el día de la entrega, una vez hecha la reserva. Así es nuestro criadero en Cáceres."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Enviáis cachorros a otras ciudades de España?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, a toda España, pero nunca como paquetería. Puedes venir a recogerlo a Cáceres, podemos llevártelo nosotros en persona o lo organizamos con un transportista especializado en animales vivos. La entrega a domicilio tiene un suplemento que depende de la distancia y se acuerda antes de reservar. Muchas familias vienen de Madrid, Sevilla o Badajoz. Más detalles sobre la entrega de cachorros en toda España."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuál es el mejor perro pequeño para personas con alergia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ningún perro es 100 % hipoalergénico: el alérgeno está en la saliva y la caspa, no en el pelo. Aun así, las razas que apenas sueltan pelo, como el Caniche Toy y el Schnauzer Miniatura, suelen dar menos síntomas a personas con alergia leve. Si tu alergia es fuerte o tienes asma, consúltalo con tu alergólogo y pasa tiempo con el perro antes de decidir. Comparamos las opciones en nuestra guía de perros hipoalergénicos pequeños."
-      }
-    }
-  ]
-}
+<!-- datos:estructurados (generado por scripts/datos-estructurados.mjs) -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://deterrajaras.es/#website","url":"https://deterrajaras.es/","name":"Deterrajaras","inLanguage":"es-ES","publisher":{"@id":"https://deterrajaras.es/#negocio"}},
+{"@type":"LocalBusiness","@id":"https://deterrajaras.es/#negocio","name":"Deterrajaras","description":"Criadero familiar de Caniche Toy y Schnauzer Miniatura en Cáceres, Extremadura. Núcleo Zoológico registrado. Más de 20 años de experiencia. Cachorros con chip, vacunas y documentación completa.","url":"https://deterrajaras.es/","telephone":"+34670225384","email":"criaderodeterrajaras@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Cáceres","addressRegion":"Extremadura","postalCode":"10004","addressCountry":"ES"},"areaServed":[{"@type":"City","name":"Cáceres"},{"@type":"City","name":"Badajoz"},{"@type":"City","name":"Mérida"},{"@type":"City","name":"Plasencia"},{"@type":"City","name":"Madrid"},{"@type":"City","name":"Salamanca"},{"@type":"City","name":"Sevilla"},{"@type":"AdministrativeArea","name":"Extremadura"},{"@type":"Country","name":"España"}],"priceRange":"€€","knowsAbout":["Caniche Toy","Schnauzer Miniatura","Crianza responsable de perros","Núcleo Zoológico"],"sameAs":["https://www.instagram.com/deterrajaras/","https://www.tiktok.com/@deterrajaras"],"founder":{"@id":"https://deterrajaras.es/#juanra"},"logo":{"@type":"ImageObject","url":"https://deterrajaras.es/favicon.png","contentUrl":"https://deterrajaras.es/favicon.png","width":512,"height":512},"image":[{"@type":"ImageObject","url":"https://deterrajaras.es/imagenes_caniches/cachorros_caniches_001.jpeg","contentUrl":"https://deterrajaras.es/imagenes_caniches/cachorros_caniches_001.jpeg","width":1200,"height":1600},{"@type":"ImageObject","url":"https://deterrajaras.es/imagenes_caniches/schnauzer-mini-negro-y-sal-pimienta-1200.webp","contentUrl":"https://deterrajaras.es/imagenes_caniches/schnauzer-mini-negro-y-sal-pimienta-1200.webp","width":1200,"height":900}]},
+{"@type":"Person","@id":"https://deterrajaras.es/#juanra","name":"Juanra","jobTitle":"Criador","url":"https://deterrajaras.es/#historia","worksFor":{"@id":"https://deterrajaras.es/#negocio"},"description":"Criador de Caniche Toy y Schnauzer Miniatura con más de 20 años de experiencia y trayectoria en competición nacional de Schnauzer Miniatura.","knowsAbout":["Caniche Toy","Schnauzer Miniatura","Cría responsable de perros","Stripping del Schnauzer Miniatura","Pruebas de salud en reproductores"]},
+{"@type":"WebPage","@id":"https://deterrajaras.es/#webpage","url":"https://deterrajaras.es/","name":"Criadero de Caniche Toy y Schnauzer Mini en Cáceres","description":"Criadero familiar con Núcleo Zoológico en Cáceres. Caniche Toy y Schnauzer Mini criados en casa, con chip y contrato. Lista de espera completa por ahora.","inLanguage":"es-ES","isPartOf":{"@id":"https://deterrajaras.es/#website"},"about":{"@id":"https://deterrajaras.es/#negocio"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://deterrajaras.es/imagenes_caniches/cachirris%205.webp","contentUrl":"https://deterrajaras.es/imagenes_caniches/cachirris%205.webp","width":2048,"height":1536}},
+{"@type":"FAQPage","@id":"https://deterrajaras.es/#faq","isPartOf":{"@id":"https://deterrajaras.es/#webpage"},"mainEntity":[{"@type":"Question","name":"¿Cuánto cuesta un Caniche Toy?","acceptedAnswer":{"@type":"Answer","text":"En España, un Caniche Toy (o Poodle Toy) de criador responsable cuesta entre 900 € y 2.500 € en 2026. El precio depende del color, el pedigrí, las pruebas de salud de los padres y lo que incluya la entrega. Un cachorro por 300 € no sale de un criadero legal: ese precio no cubre ni los costes veterinarios. El precio de cada camada te lo damos por WhatsApp. Aquí tienes el desglose completo del precio del Caniche Toy."}},{"@type":"Question","name":"¿Cómo saber si un criadero de perros es legal?","acceptedAnswer":{"@type":"Answer","text":"Pide su número de Núcleo Zoológico y compruébalo con la consejería de su comunidad autónoma. Además, un criadero legal entrega el cachorro con microchip, cartilla sanitaria y contrato de compraventa, y no tiene problema en enseñarte dónde viven los cachorros. Nosotros somos Núcleo Zoológico registrado en Extremadura. Te explicamos cómo comprobar si un criador es legal, paso a paso."}},{"@type":"Question","name":"¿A qué edad se puede separar a un cachorro de su madre?","acceptedAnswer":{"@type":"Answer","text":"Nunca antes de las 8 semanas: la Ley 7/2023 de Bienestar Animal prohíbe vender o ceder perros más jóvenes. Esas semanas con la madre y los hermanos son clave para su salud y su carácter. Nosotros los entregamos cuando tienen las dos vacunas puestas, con 2 o 3 meses. Si alguien te ofrece un cachorro de 5 o 6 semanas, es una señal de alarma."}},{"@type":"Question","name":"¿Cómo funciona la reserva de un cachorro?","acceptedAnswer":{"@type":"Answer","text":"Cuando eliges tu cachorro, se reserva a tu nombre con una señal que se descuenta del precio final: no es un coste extra. El importe depende de la camada y te lo explicamos antes de que pagues nada. Ahora mismo no hay cachorros disponibles y la lista de espera está completa, así que no estamos apuntando a más familias: anunciaremos en la web cuándo tendremos nuevas camadas. Consulta las camadas disponibles y la lista de espera."}},{"@type":"Question","name":"¿Puedo ver al cachorro y a la madre antes de llevármelo?","acceptedAnswer":{"@type":"Answer","text":"Sí, en fotos, vídeos y videollamada siempre que quieras: te enseñamos a tu cachorro, a la madre y dónde crecen. No hacemos visitas al criadero, porque hasta que los cachorros terminan sus vacunas no conviene que pase gente de fuera y las madres necesitan tranquilidad. Conoces a tu cachorro en persona el día de la entrega, una vez hecha la reserva. Así es nuestro criadero en Cáceres."}},{"@type":"Question","name":"¿Cuánto cuesta un Schnauzer Miniatura?","acceptedAnswer":{"@type":"Answer","text":"Un Schnauzer Miniatura de criador responsable cuesta entre 900 € y 2.000 € en España en 2026. El negro y el sal y pimienta suelen ser los más asequibles; el blanco, el más caro. Por debajo de 500 €, desconfía: casi siempre falta algo, y suele ser la salud. Te contamos qué influye en el precio del Schnauzer Mini, y el de nuestras camadas te lo damos por WhatsApp."}},{"@type":"Question","name":"¿Qué papeles debe llevar un cachorro al comprarlo?","acceptedAnswer":{"@type":"Answer","text":"Como mínimo: microchip, cartilla sanitaria sellada por un veterinario colegiado con vacunas y desparasitaciones al día, y contrato de compraventa conforme a la Ley 7/2023. La ley obliga a que el cachorro esté identificado con microchip antes de venderse, y después se hace el cambio de titularidad a tu nombre. Si se vende como raza pura, pide también el pedigrí (LOE). Nuestros cachorros salen con microchip, cartilla y contrato, sin excepción. Más en cómo comprar un cachorro con garantías."}},{"@type":"Question","name":"¿Enviáis cachorros a otras ciudades de España?","acceptedAnswer":{"@type":"Answer","text":"Sí, a toda España, pero nunca como paquetería. Puedes venir a recogerlo a Cáceres, podemos llevártelo nosotros en persona o lo organizamos con un transportista especializado en animales vivos. La entrega a domicilio tiene un suplemento que depende de la distancia y se acuerda antes de reservar. Muchas familias vienen de Madrid, Sevilla o Badajoz. Más detalles sobre la entrega de cachorros en toda España."}},{"@type":"Question","name":"¿Cuál es el mejor perro pequeño para personas con alergia?","acceptedAnswer":{"@type":"Answer","text":"Ningún perro es 100 % hipoalergénico: el alérgeno está en la saliva y la caspa, no en el pelo. Aun así, las razas que apenas sueltan pelo, como el Caniche Toy y el Schnauzer Miniatura, suelen dar menos síntomas a personas con alergia leve. Si tu alergia es fuerte o tienes asma, consúltalo con tu alergólogo y pasa tiempo con el perro antes de decidir. Comparamos las opciones en nuestra guía de perros hipoalergénicos pequeños."}}]}
+]}
 </script>
+<!-- /datos:estructurados -->
     <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -836,78 +767,6 @@ body:has(.ck) .wa-float{opacity:0;pointer-events:none}
 
 <script src="/assets/sitio.js" defer></script>
 <script src="/assets/home/home.js?v=20261103b" defer></script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": ["LocalBusiness", "PetStore", "AnimalBreeder"],
-      "@id": "https://deterrajaras.es/#negocio",
-      "name": "Deterrajaras",
-      "description": "Criadero familiar de Caniche Toy y Schnauzer Miniatura en Cáceres, Extremadura. Núcleo Zoológico registrado. Más de 20 años de experiencia. Cachorros con chip, vacunas y documentación completa.",
-      "url": "https://deterrajaras.es",
-      "telephone": "+34670225384",
-      "email": "criaderodeterrajaras@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Cáceres",
-        "addressRegion": "Extremadura",
-        "postalCode": "10004",
-        "addressCountry": "ES"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-          "opens": "09:00",
-          "closes": "21:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Saturday","Sunday"],
-          "opens": "10:00",
-          "closes": "20:00"
-        }
-      ],
-      "sameAs": [
-        "https://www.instagram.com/deterrajaras/",
-        "https://www.tiktok.com/@deterrajaras"
-      ],
-      "founder": { "@id": "https://deterrajaras.es/#juanra" },
-      "priceRange": "€€",
-      "image": "https://deterrajaras.es/imagenes_caniches/cachorros_caniches_001.jpeg",
-      "knowsAbout": ["Caniche Toy", "Schnauzer Miniatura", "Crianza responsable de perros", "Núcleo Zoológico"],
-      "areaServed": [
-        {"@type": "City", "name": "Cáceres"},
-        {"@type": "City", "name": "Badajoz"},
-        {"@type": "City", "name": "Mérida"},
-        {"@type": "City", "name": "Plasencia"},
-        {"@type": "City", "name": "Madrid"},
-        {"@type": "City", "name": "Salamanca"},
-        {"@type": "City", "name": "Sevilla"},
-        {"@type": "AdministrativeArea", "name": "Extremadura"}
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://deterrajaras.es/#juanra",
-      "name": "Juanra",
-      "jobTitle": "Criador",
-      "worksFor": { "@id": "https://deterrajaras.es/#negocio" },
-      "description": "Criador de Caniche Toy y Schnauzer Miniatura con más de 20 años de experiencia y trayectoria en competición nacional de Schnauzer Miniatura.",
-      "knowsAbout": ["Caniche Toy", "Schnauzer Miniatura", "Cría responsable de perros", "Stripping del Schnauzer Miniatura", "Pruebas de salud en reproductores"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://deterrajaras.es/#website",
-      "name": "Deterrajaras",
-      "url": "https://deterrajaras.es/",
-      "inLanguage": "es-ES",
-      "publisher": { "@id": "https://deterrajaras.es/#negocio" }
-    }
-  ]
-}
-</script>
 <script src="/assets/cookies.js" defer></script>
 </body>
 </html>
