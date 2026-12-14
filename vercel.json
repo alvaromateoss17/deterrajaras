@@ -264,6 +264,16 @@
       "permanent": true
     },
     {
+      "source": "/como-comprar-un-cachorro",
+      "destination": "/blog/como-comprar-un-cachorro",
+      "permanent": true
+    },
+    {
+      "source": "/como-saber-si-un-criador-de-perros-es-legal",
+      "destination": "/blog/como-saber-si-un-criador-de-perros-es-legal",
+      "permanent": true
+    },
+    {
       "source": "/blog/como-comprar-un-cachorro.html",
       "destination": "/blog/como-comprar-un-cachorro",
       "permanent": true
