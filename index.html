@@ -155,7 +155,8 @@ input::placeholder,textarea::placeholder{color:#8A6A60;opacity:1}
 .gal{scroll-margin-top:80px;list-style:none;margin-top:clamp(16px,2vw,20px);padding:0;display:flex;flex-wrap:wrap;gap:clamp(10px,1.4vw,16px)}
 .gal li{flex:1 1 150px;height:clamp(150px,18vw,240px);border-radius:var(--r-m);overflow:hidden;background:var(--melocoton)}
 .gal li:first-child{flex:1.3 1 220px}
-.insta{margin-top:20px}
+.redes{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:20px}
+.redes .link-flecha{min-height:44px}
 @media (max-width:520px){.vid{flex-basis:100%}.vid-row{flex-direction:column-reverse}}
 
 /* ── Así criamos ── */
@@ -525,7 +526,10 @@ body:has(.ck) .wa-float{opacity:0;pointer-events:none}
                 <li data-reveal="img" data-delay="160"><img src="/imagenes_caniches/home_gal_camada_caniche_600.webp" alt="Camada de cuatro cachorros de Caniche Toy en el criadero Deterrajaras" width="600" height="800" loading="lazy" decoding="async"></li>
                 <li data-reveal="img" data-delay="240"><img src="/imagenes_caniches/home_gal_cachorros_schnauzer_600.webp" alt="Cachorros de Schnauzer Miniatura negros en el criadero Deterrajaras, Cáceres" width="600" height="450" loading="lazy" decoding="async"></li>
             </ul>
-            <a href="https://www.instagram.com/deterrajaras/" class="link-flecha insta"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Ver más en Instagram</a>
+            <div class="redes">
+                <a href="https://www.instagram.com/deterrajaras/" class="link-flecha"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Ver más en Instagram</a>
+                <a href="https://www.tiktok.com/@deterrajaras" class="link-flecha"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V3a5 5 0 0 0 5 5"/></svg>Ver más en TikTok</a>
+            </div>
         </div>
     </section>
 
@@ -742,6 +746,8 @@ body:has(.ck) .wa-float{opacity:0;pointer-events:none}
                     <li><a href="tel:+34670225384">670 225 384</a></li>
                     <li><a href="https://wa.me/34670225384">WhatsApp</a></li>
                     <li><a href="mailto:criaderodeterrajaras@gmail.com">criaderodeterrajaras@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/deterrajaras/">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/@deterrajaras">TikTok</a></li>
                     <li>Cáceres · 10004 · Extremadura</li>
                 </ul>
             </div>
