@@ -13,3 +13,11 @@ imagenes_caniches/Nuestros-perros.MP4
 
 # Fotos que descarga scripts/sync-panel.mjs al construir (no van al repo)
 imagenes_panel/
+
+# Documentos internos: no van al repositorio público
+/*.md
+!/CLAUDE.md
+/*.numbers
+/.claude/
+/.impeccable/
+/.taste-skill/
