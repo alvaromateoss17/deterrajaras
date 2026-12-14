@@ -276,6 +276,18 @@ function aplicar(html, grafo) {
   return puesto ? salida : html.replace('</head>', () => `${bloque}\n</head>`);
 }
 
+// Avisa (sin tumbar el build) si las medidas declaradas para compartir no son
+// las del archivo.
+function revisarMedidasOg(archivo, html) {
+  const valor = (p) => new RegExp(`<meta property="${p}" content="([^"]*)"`).exec(html)?.[1];
+  const [og, w, h] = ['og:image', 'og:image:width', 'og:image:height'].map(valor);
+  if (!og || !w || !h) return;
+  const real = imagen(og);
+  if (real.width && (real.width !== Number(w) || real.height !== Number(h))) {
+    console.warn(`[datos] ${archivo}: og:image declara ${w}x${h} y la imagen mide ${real.width}x${real.height}`);
+  }
+}
+
 function paginas() {
   const lista = (dir) => readdirSync(join(RAIZ, dir), { withFileTypes: true })
     .filter((e) => e.isFile() && e.name.endsWith('.html'))
@@ -293,6 +305,7 @@ for (const archivo of paginas()) {
     const original = bytes.toString('utf8', bom ? 3 : 0);
     const crlf = original.includes('\r\n');
     const html = original.replace(/\r\n/g, '\n');
+    revisarMedidasOg(archivo, html);
     const grafo = generar(html);
     if (!grafo) continue;
     const nuevo = aplicar(html, grafo);
