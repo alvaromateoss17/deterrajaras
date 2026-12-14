@@ -32,6 +32,16 @@
     overflow-wrap: anywhere;
 }
 
+/* En móvil cada página da 44×44 px mínimos a los enlaces. En las migas el texto
+   va centrado en esos 44 px de alto, a la par de los separadores, y el ancho
+   mínimo baja a 24 px para no abrir huecos desiguales entre niveles. */
+.breadcrumb-inner a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+}
+
 .article-meta {
     flex-wrap: wrap;
 }
