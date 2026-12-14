@@ -12,6 +12,7 @@
       "@type": "PostalAddress",
       "addressLocality": "Cáceres",
       "addressRegion": "Extremadura",
+      "postalCode": "10004",
       "addressCountry": "ES"
     },
     "areaServed": [
