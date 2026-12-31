@@ -61,9 +61,27 @@
         });
     }
 
+    /* Estado de consentimiento para assets/medicion.js. No cambia el Consent Mode. */
+    var ID_GA4 = 'G-63GRF9EDSL';
+    function analiticaPermitida() {
+        return leerDecision() === 'si';
+    }
+    function aplicarGaDisable(desactivar) {
+        window['ga-disable-' + ID_GA4] = !!desactivar;
+    }
+    function avisarConsentimiento() {
+        try {
+            d.dispatchEvent(new CustomEvent('dtj:consentimiento', {
+                detail: { analitica: analiticaPermitida() }
+            }));
+        } catch (e) { /* navegadores antiguos: medicion.js lee el helper al medir */ }
+    }
+    window.dtjAnaliticaPermitida = analiticaPermitida;
+
     var cargado = false;
     function arrancarMedicion() {
         if (!MEDICION) return;
+        aplicarGaDisable(false);
         gtag('consent', 'update', { analytics_storage: 'granted' });
         if (cargado) return;
         cargado = true;
@@ -132,6 +150,7 @@
     }
 
     function revocarMedicion() {
+        aplicarGaDisable(true);
         if (MEDICION) {
             gtag('consent', 'update', {
                 analytics_storage: 'denied',
@@ -157,6 +176,7 @@
         cerrar();
         if (valor === 'si') arrancarMedicion();
         else revocarMedicion();
+        avisarConsentimiento();
     }
 
     function mostrar() {
@@ -182,6 +202,7 @@
     }
 
     var decision = leerDecision();
+    aplicarGaDisable(decision !== 'si');
     if (decision === 'si') arrancarMedicion();
     else if (decision === 'no') borrarCookies();   /* limpia restos de antes de este arreglo */
     else if (decision === null && MEDICION) mostrar();
@@ -192,6 +213,8 @@
         if (!enlace) return;
         e.preventDefault();
         try { localStorage.removeItem(CLAVE); } catch (err) { /* da igual */ }
+        aplicarGaDisable(true);
+        avisarConsentimiento();
         mostrar();
     });
 })();
