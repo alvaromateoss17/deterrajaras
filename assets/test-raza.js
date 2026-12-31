@@ -36,6 +36,7 @@
         reiniciar();
         progreso(1);
         verPantalla('slide-1');
+        if (typeof window.dtjMedir === 'function') window.dtjMedir('quiz_start', {});
     }
 
     function repetir() {
@@ -71,6 +72,10 @@
             verPantalla('slide-result-schnauzer');
         } else {
             verPantalla('slide-result-empate');
+        }
+        if (typeof window.dtjMedir === 'function') {
+            var raza = puntos.C > puntos.S ? 'caniche_toy' : (puntos.S > puntos.C ? 'schnauzer_mini' : 'empate');
+            window.dtjMedir('quiz_complete', { breed: raza });
         }
     }
 

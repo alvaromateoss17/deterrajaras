@@ -107,15 +107,34 @@
             if (json.success) {
                 form.hidden = true;
                 d.getElementById('contactOk').hidden = false;
+                /* Solo el envío real: la casilla trampa no cuenta como lead. */
+                var trampa = form.querySelector('[name="botcheck"]');
+                if (!(trampa && trampa.checked) && typeof w.dtjMedir === 'function') {
+                    w.dtjMedir('generate_lead', { form_name: 'contact_home', lead_method: 'form' });
+                }
             } else {
                 btn.disabled = false;
                 btn.textContent = 'Enviar mensaje';
                 alert('Error al enviar. Inténtalo de nuevo o escríbenos directamente.');
+                if (typeof w.dtjMedir === 'function') {
+                    w.dtjMedir('form_error', {
+                        form_name: 'contact_home',
+                        error_type: 'server',
+                        error_status: res.status
+                    });
+                }
             }
         } catch (err) {
             btn.disabled = false;
             btn.textContent = 'Enviar mensaje';
             alert('Error de conexión. Inténtalo de nuevo.');
+            if (typeof w.dtjMedir === 'function') {
+                w.dtjMedir('form_error', {
+                    form_name: 'contact_home',
+                    error_type: 'network',
+                    error_status: 0
+                });
+            }
         }
     });
 
