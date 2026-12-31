@@ -32,7 +32,7 @@ def paginas():
     salida = subprocess.run(['git', 'ls-files', '-z', '*.html'],
                             cwd=RAIZ, capture_output=True, check=True).stdout
     for nombre in salida.split(b'\0'):
-        if nombre and b'googlee' not in nombre:
+        if nombre and b'googlee' not in nombre and nombre != b'vista-previa.html':
             yield RAIZ / nombre.decode()
 
 
@@ -434,6 +434,12 @@ def main():
             if guion not in texto:
                 texto = texto.replace(
                     '</body>', f'<script src="{guion}" defer></script>\n</body>', 1)
+        # La medición va siempre detrás de cookies.js: necesita el consentimiento.
+        if '/assets/cookies.js' in texto and '/assets/medicion.js' not in texto:
+            texto = texto.replace(
+                '<script src="/assets/cookies.js" defer></script>',
+                '<script src="/assets/cookies.js" defer></script>\n<script src="/assets/medicion.js" defer></script>',
+                1)
 
         if texto != original:
             print(f'  {rel}: {len(original):>7} → {len(texto):>7} bytes')
